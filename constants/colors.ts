@@ -1,0 +1,32 @@
+export const colors = {
+  bg: '#FFF8F0',
+  card: '#FFFFFF',
+  text: '#2A2A2A',
+  textSub: '#777',
+  textHint: '#999',
+  primary: '#4CAF50',
+  primaryDark: '#388E3C',
+  danger: '#E04E3F',
+  warn: '#F39C12',
+  caution: '#F4D03F',
+  ok: '#7DCB85',
+  border: '#EEE',
+  divider: '#F2EFEA',
+  shadow: 'rgba(0,0,0,0.08)',
+  badgeBgRed: '#FCE7E4',
+  badgeBgOrange: '#FFEFD9',
+  badgeBgYellow: '#FFF7CB',
+  badgeBgGreen: '#E2F4E4',
+  chipBg: '#F4F0E8',
+  chipBgActive: '#4CAF50',
+  chipText: '#5C5C5C',
+  chipTextActive: '#FFFFFF',
+};
+
+export const expiryColors = {
+  expired: { bg: colors.badgeBgRed, fg: colors.danger, label: '期限切れ' },
+  today: { bg: colors.badgeBgRed, fg: colors.danger, label: '今日中' },
+  soon: { bg: colors.badgeBgOrange, fg: colors.warn, label: '3日以内' },
+  watch: { bg: colors.badgeBgYellow, fg: '#A57E0F', label: '7日以内' },
+  fine: { bg: colors.badgeBgGreen, fg: colors.primaryDark, label: '余裕あり' },
+};
