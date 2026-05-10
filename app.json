@@ -23,7 +23,11 @@
         "foregroundImage": "./assets/images/android-icon-foreground.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
       "output": "static",
@@ -54,12 +58,15 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": ""
+        "projectId": "2c7da49d-9b88-4a83-b0b2-e30957de35c2"
       }
     },
     "owner": "mrt168",
     "runtimeVersion": {
       "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/2c7da49d-9b88-4a83-b0b2-e30957de35c2"
     }
   }
 }
